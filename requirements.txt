@@ -1,0 +1,9 @@
+python-terrier>=0.11.0
+ir-datasets>=0.5.8
+ir-measures>=0.3.3
+transformers>=4.51.3
+torch
+pandas
+numpy
+scipy
+tqdm

@@ -1,0 +1,50 @@
+[
+  {
+    "category": "definition_clarification",
+    "description": "Clarify definition or meaning queries.",
+    "selection_cues": ["default"],
+    "reformulation_instruction": "Add concise defining, domain, or explanatory terms while preserving the core concept."
+  },
+  {
+    "category": "comparison_dimension_expansion",
+    "description": "Expand comparison queries using discriminative dimensions.",
+    "selection_cues": [" vs ", "difference", "compare"],
+    "reformulation_instruction": "Add comparison dimensions such as speed, cost, range, structure, use, reliability, or function."
+  },
+  {
+    "category": "cause_reason_expansion",
+    "description": "Expand cause or reason queries with close causes, triggers, symptoms, or risk factors.",
+    "selection_cues": ["cause", "why", "pain", "symptom"],
+    "reformulation_instruction": "Add tightly related causal, trigger, risk, or symptom terms without changing the information need."
+  },
+  {
+    "category": "entity_background_expansion",
+    "description": "Disambiguate people or entities with role, profession, or background.",
+    "selection_cues": ["who is", "who was", "who sings", "who wrote", "who invented", "who founded"],
+    "reformulation_instruction": "Add concise identifying background terms that specify the intended entity."
+  },
+  {
+    "category": "location_time_specificity",
+    "description": "Clarify date, location, threshold, or temporal queries.",
+    "selection_cues": ["when", "where", "temperature", "how long", "how old"],
+    "reformulation_instruction": "Add concise location, date, origin, threshold, or time-specific terms."
+  },
+  {
+    "category": "taxonomy_membership_expansion",
+    "description": "Clarify category, membership, or classification queries.",
+    "selection_cues": ["type", "part of", "classification", "kind of"],
+    "reformulation_instruction": "Add parent class, taxonomy, category, or membership terms."
+  },
+  {
+    "category": "process_mechanism_expansion",
+    "description": "Clarify process, mechanism, or how-it-works queries.",
+    "selection_cues": ["how does", "how do", "how are", "how is"],
+    "reformulation_instruction": "Add process, mechanism, step, or working-principle cues."
+  },
+  {
+    "category": "medical_usage_expansion",
+    "description": "Clarify medical usage or indication queries.",
+    "selection_cues": ["used for", "prescribed", "supplement", "treat"],
+    "reformulation_instruction": "Preserve the drug or condition name and add use, treatment, indication, symptom, or disease terms."
+  }
+]
